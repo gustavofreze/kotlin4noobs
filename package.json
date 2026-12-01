@@ -20,17 +20,17 @@
     "typecheck": "astro check"
   },
   "dependencies": {
-    "astro": "7.4.7"
+    "astro": "7.4.13"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@astrojs/markdown-remark": "7.3.5",
-    "@biomejs/biome": "2.6.4",
-    "@tailwindcss/vite": "4.3.3",
-    "pagefind": "1.5.2",
-    "shiki": "4.5.0",
-    "tailwindcss": "4.3.3",
+    "@astrojs/markdown-remark": "7.3.10",
+    "@biomejs/biome": "2.6.9",
+    "@tailwindcss/vite": "4.3.5",
+    "pagefind": "1.6.0",
+    "shiki": "4.6.0",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   }
 }

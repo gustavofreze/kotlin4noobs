@@ -9,3 +9,9 @@ allowBuilds:
 # Drop this once pnpm typecheck passes without it.
 overrides:
   '@napi-rs/wasm-runtime@1.2.4>@emnapi/runtime': 1.11.3
+
+  # svgo 4.1.0, the latest release, asks for css-select 6 and css-what 7, which bring the css-what and domutils
+  # versions of the open advisories. The fixes exist only from css-what 8.1.0 and domutils 4.1.0 on.
+  # Drop these once svgo asks for css-select 7 and css-what 8 by itself.
+  'svgo@4.1.0>css-select': 7.0.0
+  'svgo@4.1.0>css-what': 8.1.0

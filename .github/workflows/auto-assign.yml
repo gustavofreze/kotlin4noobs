@@ -16,7 +16,7 @@ jobs:
       pull-requests: write
     steps:
       - name: Assign issues and pull requests
-        uses: gustavofreze/auto-assign@2b04688604e1bc6649d9d75c8273b1699c413853 # 3.0.0
+        uses: gustavofreze/auto-assign@cff15e39d4bf8cb90a7ab9d6851b4a82f167179c # 3.0.2
         with:
           assignees: '${{ vars.ASSIGNEES }}'
           github_token: '${{ secrets.GITHUB_TOKEN }}'
